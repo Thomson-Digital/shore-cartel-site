@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=4.2" />
 </head>
 <body>
   <a class="skip-link" href="#rack">Skip to the clothes rack</a>
@@ -76,18 +76,19 @@
 
       <div class="wrap rack-head">
         <div>
-          <p class="mono eyebrow eyebrow-light">01 / Boutique Clothes Rack</p>
+          <p class="mono eyebrow eyebrow-light">Boutique Clothes Rack</p>
           <h2 id="rack-title">The Rack</h2>
         </div>
 
         <div class="rack-controls-bar">
           <div class="rack-filters" role="tablist" aria-label="Filter garments by category">
-            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All <span class="mono">6</span></button>
-            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="tops">Tops &amp; Hoodies <span class="mono">3</span></button>
-            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="bottoms">Bottoms <span class="mono">2</span></button>
-            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="headwear">Headwear <span class="mono">1</span></button>
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="tees">Tees</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="layers">Layers</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="joggers">Joggers</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="activewear">Activewear</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="headwear">Headwear</button>
           </div>
-          <span class="mono rack-counter" id="rack-counter" aria-live="polite">01 / 06</span>
         </div>
       </div>
 
@@ -119,8 +120,6 @@
       <div class="wrap plaque-wrap">
         <div class="atelier-plaque" id="atelier-plaque" aria-live="polite">
           <div class="plaque-meta mono">
-            <span id="plaque-index">02</span>
-            <span class="plaque-sep">/</span>
             <span id="plaque-cat">Tees</span>
             <span class="plaque-sep">&middot;</span>
             <span id="plaque-blank">Shaka Wear max heavyweight tee</span>
@@ -138,7 +137,7 @@
           </div>
         </div>
 
-        <div class="rack-dots" id="rack-dots" aria-label="Garment position"></div>
+        <div class="rack-progress" aria-hidden="true"><span class="rack-progress-bar" id="rack-progress-bar"></span></div>
         <p class="mono rack-hint"><span class="hint-desktop">Click any garment, drag the rail, or use &larr; &rarr; keys</span><span class="hint-mobile">Swipe or tap a garment on the rail</span></p>
       </div>
     </section>
@@ -148,7 +147,7 @@
       <div class="wrap">
         <div class="fitting-head">
           <div>
-            <p class="mono eyebrow">02 / Virtual Fitting Room</p>
+            <p class="mono eyebrow">Virtual Fitting Room</p>
             <h2 id="fitting-title">The Mirror</h2>
           </div>
 
@@ -179,9 +178,9 @@
                   <div class="mirror-silhouette">
                     <!-- Crown Zone: Headwear -->
                     <div class="mirror-zone zone-headwear" data-zone="headwear">
-                      <button type="button" class="zone-arrow zone-prev" data-swap="headwear" data-dir="-1" aria-label="Previous headwear">&#8249;</button>
+                      <button type="button" class="zone-arrow zone-prev" data-swap="headwear" data-dir="-1" aria-label="Swap headwear: cap or no headwear">&#8249;</button>
                       <button type="button" class="zone-stage" id="zone-stage-headwear" data-slot-inspect="headwear" aria-label="Inspect equipped headwear"></button>
-                      <button type="button" class="zone-arrow zone-next" data-swap="headwear" data-dir="1" aria-label="Next headwear">&#8250;</button>
+                      <button type="button" class="zone-arrow zone-next" data-swap="headwear" data-dir="1" aria-label="Swap headwear: cap or no headwear">&#8250;</button>
                     </div>
 
                     <!-- Torso Zone: Top / Hoodie -->
@@ -216,37 +215,21 @@
             <div class="dock-card">
               <div class="dock-card-head">
                 <p class="mono dock-label">Curated Looks</p>
-                <span class="mono dock-sub">4 Presets</span>
+                <span class="mono dock-sub">Coastal edits</span>
               </div>
-              <div class="presets-grid" role="group" aria-label="Curated outfit presets">
-                <button type="button" class="preset-btn" data-preset="dawn-walk">
-                  <span class="mono preset-num">01</span>
-                  <span class="preset-title">Dawn Walk</span>
-                </button>
-                <button type="button" class="preset-btn" data-preset="salt-air">
-                  <span class="mono preset-num">02</span>
-                  <span class="preset-title">Salt Air Standard</span>
-                </button>
-                <button type="button" class="preset-btn" data-preset="dusk-layers">
-                  <span class="mono preset-num">03</span>
-                  <span class="preset-title">Dusk Layers</span>
-                </button>
-                <button type="button" class="preset-btn" data-preset="low-tide">
-                  <span class="mono preset-num">04</span>
-                  <span class="preset-title">Low Tide</span>
-                </button>
-              </div>
+              <div class="presets-grid" id="presets-grid" role="group" aria-label="Curated outfit presets"></div>
               <div class="dock-actions">
                 <button type="button" class="btn btn-ink" id="shuffle-fit">Shuffle Look</button>
                 <button type="button" class="btn btn-line" id="copy-fit">Copy Fit Link</button>
               </div>
               <p class="copy-status mono" id="copy-status" role="status" aria-live="polite"></p>
+              <input class="copy-fallback mono" id="copy-fallback" type="text" readonly aria-label="Fit link" hidden />
             </div>
 
             <div class="dock-card receipt-card" aria-live="polite">
               <div class="dock-card-head">
                 <p class="mono dock-label">Outfit Tag</p>
-                <span class="mono dock-sub">3 Pieces</span>
+                <span class="mono dock-sub" id="outfit-count">3 Pieces</span>
               </div>
               <ul class="receipt-list" id="fit-list"></ul>
               <div class="receipt-total">
@@ -265,7 +248,7 @@
     <section class="ethos" id="ethos" aria-labelledby="ethos-title">
       <div class="wrap ethos-grid">
         <div>
-          <p class="mono eyebrow">03 / Ethos</p>
+          <p class="mono eyebrow">Ethos</p>
           <h2 id="ethos-title">The beach closes.<br />We don't.</h2>
         </div>
         <div class="ethos-copy">
@@ -335,6 +318,6 @@
 
   <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=4.2"></script>
 </body>
 </html>
