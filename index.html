@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shore Cartel — Made for the walk back from the beach</title>
-  <meta name="description" content="Shore Cartel. Quiet coastal essentials: heavyweight cotton tees, garment-dyed fleece, joggers, activewear, and signature headwear. Made for the walk back from the beach." />
+  <meta name="description" content="Shore Cartel digital boutique and virtual fitting room. Quiet coastal essentials: heavyweight cotton tees, garment-dyed fleece, joggers, activewear, and signature headwear. Made for the walk back from the beach." />
   <meta property="og:title" content="Shore Cartel" />
   <meta property="og:description" content="Made for the walk back from the beach." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://shorecartel.com/" />
-  <meta name="theme-color" content="#09131D" />
+  <meta name="theme-color" content="#081018" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,38 +17,38 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#collection">Skip to collection</a>
+  <a class="skip-link" href="#rack">Skip to the clothes rack</a>
 
   <header class="nav" id="nav">
     <div class="nav-shell">
       <a class="nav-brand" href="#top" aria-label="Shore Cartel home">
-        <img src="assets/logo-live-cream.png" alt="Shore Cartel" width="148" height="78" />
+        <img src="assets/logo-live-cream.png" alt="Shore Cartel" width="140" height="74" />
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#collection">Collection</a>
-        <a href="#brand">The Brand</a>
-        <a href="#drop-list">Drop List</a>
+        <a href="#rack">The Rack</a>
+        <a href="#fitting-room">Fitting Room</a>
+        <a href="#ethos">Ethos</a>
       </nav>
-      <a class="nav-shop" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop on Etsy</a>
+      <a class="nav-shop" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop Etsy <span aria-hidden="true">&#8599;</span></a>
       <button class="nav-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
         <span></span><span></span>
       </button>
     </div>
     <div class="mobile-nav" id="mobile-nav" hidden>
-      <a href="#collection">Collection</a>
-      <a href="#brand">The Brand</a>
-      <a href="#drop-list">Drop List</a>
-      <a href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop on Etsy</a>
+      <a href="#rack">The Rack</a>
+      <a href="#fitting-room">Fitting Room</a>
+      <a href="#ethos">Ethos</a>
+      <a href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop Etsy &#8599;</a>
     </div>
   </header>
 
   <main id="top">
+    <!-- ============ HERO ============ -->
     <section class="hero" aria-label="Shore Cartel">
       <!--
         HERO DROP-IN
-        Default background is the Shore Cartel ocean photograph (assets/hero-ocean.jpg),
-        taken from the brand X header.
-        To use tomorrow's beach footage, save it as assets/hero-beach.mp4
+        Default background is the Shore Cartel ocean photograph (assets/hero-ocean.jpg).
+        To use beach footage, save it as assets/hero-beach.mp4
         (optional still: assets/hero-beach.jpg) and set CONFIG.HERO_VIDEO_SRC
         or CONFIG.HERO_IMAGE_SRC in script.js.
       -->
@@ -58,189 +58,220 @@
       <div class="hero-shade" aria-hidden="true"></div>
 
       <div class="hero-content">
-        <div class="hero-lockup">
-          <img class="hero-logo" src="assets/logo-live-cream.png" alt="Shore Cartel" width="280" height="148" />
-          <p class="mono hero-kicker">Coastal streetwear</p>
-          <h1>Made for the walk back from the beach.</h1>
-          <p class="hero-sub">Quiet coastal essentials built on heavyweight cotton tees, garment-dyed fleece, joggers, activewear, and signature headwear.</p>
-          <div class="hero-actions">
-            <a class="btn btn-light" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop on Etsy</a>
-            <a class="btn btn-line" href="#collection">View the lookbook</a>
-          </div>
+        <p class="mono hero-kicker">Coastal Atelier &middot; Digital Wardrobe</p>
+        <h1 class="hero-lockup">
+          <img class="hero-logo" src="assets/logo-live-cream.png" alt="Shore Cartel" width="320" height="169" />
+        </h1>
+        <p class="hero-tagline">Made for the walk back from the beach.</p>
+        <div class="hero-actions">
+          <a class="btn btn-cream" href="#fitting-room">Enter the Fitting Room <span aria-hidden="true">&#8595;</span></a>
+          <a class="btn btn-ghost-light" href="#rack">Browse the Rack</a>
         </div>
-        <aside class="hero-side" aria-label="Collection notes">
-          <p class="mono">32 pieces</p>
-          <p class="mono">Tees / Layers / Joggers</p>
-          <p class="mono">Headwear / Activewear</p>
-          <p class="mono">Made to order</p>
-        </aside>
       </div>
-      <a class="hero-scroll mono" href="#collection">Scroll</a>
     </section>
 
-    <section class="collection" id="collection">
+    <!-- ============ 3D BOUTIQUE CLOTHES RACK ============ -->
+    <section class="rack-section" id="rack" aria-labelledby="rack-title">
+      <div class="atelier-spotlight" aria-hidden="true"></div>
+
+      <div class="wrap rack-head">
+        <div>
+          <p class="mono eyebrow eyebrow-light">01 / Boutique Clothes Rack</p>
+          <h2 id="rack-title">The Rack</h2>
+        </div>
+
+        <div class="rack-controls-bar">
+          <div class="rack-filters" role="tablist" aria-label="Filter garments by category">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All <span class="mono">6</span></button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="tops">Tops &amp; Hoodies <span class="mono">3</span></button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="bottoms">Bottoms <span class="mono">2</span></button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="headwear">Headwear <span class="mono">1</span></button>
+          </div>
+          <span class="mono rack-counter" id="rack-counter" aria-live="polite">01 / 06</span>
+        </div>
+      </div>
+
+      <!-- Brushed-Steel Boutique Pipe Rail + 3D Perspective Stage -->
+      <div class="boutique-stage-wrap">
+        <div class="pipe-rig" aria-hidden="true">
+          <span class="pipe-rod pipe-rod-left"></span>
+          <span class="pipe-rod pipe-rod-right"></span>
+          <span class="pipe-flange pipe-flange-left"></span>
+          <span class="pipe-bar"></span>
+          <span class="pipe-flange pipe-flange-right"></span>
+        </div>
+
+        <div class="rack-stage" id="rack-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="3D boutique clothes rack">
+          <div class="rack-track" id="rack-track"></div>
+        </div>
+
+        <button type="button" class="rail-nav rail-prev" id="rail-prev" aria-label="Previous garment">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="rail-nav rail-next" id="rail-next" aria-label="Next garment">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="atelier-floor" aria-hidden="true"></div>
+      </div>
+
+      <!-- Minimal Atelier Plaque beneath centered garment -->
+      <div class="wrap plaque-wrap">
+        <div class="atelier-plaque" id="atelier-plaque" aria-live="polite">
+          <div class="plaque-meta mono">
+            <span id="plaque-index">02</span>
+            <span class="plaque-sep">/</span>
+            <span id="plaque-cat">Tees</span>
+            <span class="plaque-sep">&middot;</span>
+            <span id="plaque-blank">Shaka Wear max heavyweight tee</span>
+          </div>
+          <div class="plaque-main">
+            <div class="plaque-titles">
+              <h3 id="plaque-title">Cartel Standard Tee</h3>
+              <p class="plaque-sub"><span id="plaque-colorway">Cream</span> <span class="plaque-dot">&middot;</span> <strong class="mono" id="plaque-price">$42.99–$49.99</strong></p>
+            </div>
+            <div class="plaque-actions">
+              <button type="button" class="btn btn-cream" id="plaque-tryon">Try On <span aria-hidden="true">&#8599;</span></button>
+              <button type="button" class="btn btn-ghost-light" id="plaque-inspect">Inspect</button>
+              <a class="plaque-etsy mono" id="plaque-etsy" href="https://www.etsy.com/listing/4639271706" target="_blank" rel="noopener noreferrer">Buy on Etsy <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="rack-dots" id="rack-dots" aria-label="Garment position"></div>
+        <p class="mono rack-hint"><span class="hint-desktop">Click any garment, drag the rail, or use &larr; &rarr; keys</span><span class="hint-mobile">Swipe or tap a garment on the rail</span></p>
+      </div>
+    </section>
+
+    <!-- ============ VIRTUAL FITTING ROOM ============ -->
+    <section class="fitting-section" id="fitting-room" data-mood="daylight" aria-labelledby="fitting-title">
       <div class="wrap">
-        <div class="section-top reveal">
+        <div class="fitting-head">
           <div>
-            <p class="mono eyebrow">Lookbook / 06</p>
-            <h2>Flagship pieces</h2>
+            <p class="mono eyebrow">02 / Virtual Fitting Room</p>
+            <h2 id="fitting-title">The Mirror</h2>
           </div>
-          <p class="section-lede">Six pieces from the Shore Cartel shop. Each card links to its Etsy listing.</p>
+
+          <div class="mood-bar" role="group" aria-label="Room lighting mood">
+            <span class="mono mood-label">Lighting</span>
+            <div class="mood-pills">
+              <button type="button" class="mood-pill is-active" data-mood="daylight" aria-pressed="true"><span class="mood-dot mood-dot-day"></span>Daylight</button>
+              <button type="button" class="mood-pill" data-mood="golden" aria-pressed="false"><span class="mood-dot mood-dot-gold"></span>Golden Hour</button>
+              <button type="button" class="mood-pill" data-mood="midnight" aria-pressed="false"><span class="mood-dot mood-dot-night"></span>Midnight</button>
+            </div>
+          </div>
         </div>
 
-        <div class="filters reveal" role="toolbar" aria-label="Filter by category">
-          <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="pill" data-filter="tees" aria-pressed="false">Tees</button>
-          <button type="button" class="pill" data-filter="layers" aria-pressed="false">Layers</button>
-          <button type="button" class="pill" data-filter="bottoms" aria-pressed="false">Bottoms</button>
-          <button type="button" class="pill" data-filter="headwear" aria-pressed="false">Headwear</button>
-          <span class="mono filter-count" id="filter-count" aria-live="polite">6 pieces</span>
-        </div>
-
-        <div class="bento" id="product-grid">
-          <article class="card card-feature reveal" data-category="layers">
-            <a class="card-media" href="https://www.etsy.com/listing/4638951493" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-beach-path-hoodie.jpg" alt="Beach Path Hoodie in Denim, back print of a beach fence path, worn facing the ocean" width="1200" height="1500" />
-              <span class="card-index mono">01</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Layers</span>
-                <span>$69.99–$79.99</span>
-              </div>
-              <h3>Beach Path Hoodie</h3>
-              <p class="card-color">Denim · Comfort Colors garment-dyed pullover</p>
-              <p class="card-copy">The off-season. The crowds disappear. The ocean stays. Beach fence path graphic across the back, with a chest print.</p>
-              <div class="spec-row">
-                <span class="spec mono">S–3XL</span>
-                <span class="spec mono">Chest + back</span>
-              </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4638951493" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
+        <div class="fitting-layout">
+          <!-- Tall Architectural Arched Boutique Mirror -->
+          <div class="mirror-column">
+            <div class="mirror-fixture" aria-hidden="true">
+              <span class="fixture-bar"></span>
+              <span class="fixture-glow"></span>
             </div>
-          </article>
 
-          <article class="card reveal" data-category="tees">
-            <a class="card-media" href="https://www.etsy.com/listing/4639271706" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-cartel-standard-tee.jpg" alt="Cartel Standard Tee in Cream, front with small Shore Cartel chest logo" width="1200" height="1500" loading="lazy" />
-              <span class="card-index mono">02</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Tees</span>
-                <span>$42.99–$49.99</span>
+            <div class="arch-mirror" id="arch-mirror" aria-label="Head-to-toe outfit mirror">
+              <div class="mirror-frame-outer">
+                <div class="mirror-glass">
+                  <div class="mirror-sheen" aria-hidden="true"></div>
+                  <div class="mirror-ceiling-glow" aria-hidden="true"></div>
+
+                  <div class="mirror-silhouette">
+                    <!-- Crown Zone: Headwear -->
+                    <div class="mirror-zone zone-headwear" data-zone="headwear">
+                      <button type="button" class="zone-arrow zone-prev" data-swap="headwear" data-dir="-1" aria-label="Previous headwear">&#8249;</button>
+                      <button type="button" class="zone-stage" id="zone-stage-headwear" data-slot-inspect="headwear" aria-label="Inspect equipped headwear"></button>
+                      <button type="button" class="zone-arrow zone-next" data-swap="headwear" data-dir="1" aria-label="Next headwear">&#8250;</button>
+                    </div>
+
+                    <!-- Torso Zone: Top / Hoodie -->
+                    <div class="mirror-zone zone-top" data-zone="top">
+                      <button type="button" class="zone-arrow zone-prev" data-swap="top" data-dir="-1" aria-label="Previous top">&#8249;</button>
+                      <button type="button" class="zone-stage" id="zone-stage-top" data-slot-inspect="top" aria-label="Inspect equipped top"></button>
+                      <button type="button" class="zone-arrow zone-next" data-swap="top" data-dir="1" aria-label="Next top">&#8250;</button>
+                    </div>
+
+                    <!-- Lower Zone: Bottoms -->
+                    <div class="mirror-zone zone-bottom" data-zone="bottom">
+                      <button type="button" class="zone-arrow zone-prev" data-swap="bottom" data-dir="-1" aria-label="Previous bottom">&#8249;</button>
+                      <button type="button" class="zone-stage" id="zone-stage-bottom" data-slot-inspect="bottom" aria-label="Inspect equipped bottom"></button>
+                      <button type="button" class="zone-arrow zone-next" data-swap="bottom" data-dir="1" aria-label="Next bottom">&#8250;</button>
+                    </div>
+                  </div>
+
+                  <div class="mirror-floor-line" aria-hidden="true"></div>
+
+                  <div class="mirror-etch mono">
+                    <span id="mirror-look-name">Salt Air Standard</span>
+                    <span id="mirror-mood-name">Daylight</span>
+                  </div>
+                </div>
               </div>
-              <h3>Cartel Standard Tee</h3>
-              <p class="card-color">Cream · Shaka Wear max heavyweight tee</p>
-              <p class="card-copy">Small Shore Cartel logo on the chest. CARTEL printed across the back.</p>
-              <div class="spec-row">
-                <span class="spec mono">S–3XL</span>
-                <span class="spec mono">Chest + back</span>
-              </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4639271706" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
             </div>
-          </article>
+            <p class="mono mirror-caption">Click any piece in the mirror to inspect &middot; Use &lsaquo; &rsaquo; to swap</p>
+          </div>
 
-          <article class="card reveal" data-category="layers">
-            <a class="card-media" href="https://www.etsy.com/listing/4641254889" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-white-signature-hoodie.jpg" alt="White Signature Hoodie with navy Shore Cartel chest logo" width="1200" height="1500" loading="lazy" />
-              <span class="card-index mono">03</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Layers</span>
-                <span>$59.99</span>
+          <!-- Atelier Styling Dock -->
+          <div class="styling-dock">
+            <div class="dock-card">
+              <div class="dock-card-head">
+                <p class="mono dock-label">Curated Looks</p>
+                <span class="mono dock-sub">4 Presets</span>
               </div>
-              <h3>White Signature Hoodie</h3>
-              <p class="card-color">White · Cotton Heritage hoodie</p>
-              <p class="card-copy">Navy Shore Cartel signature logo on the left chest. Back is plain.</p>
-              <div class="spec-row">
-                <span class="spec mono">XS–4XL</span>
-                <span class="spec mono">Chest logo</span>
+              <div class="presets-grid" role="group" aria-label="Curated outfit presets">
+                <button type="button" class="preset-btn" data-preset="dawn-walk">
+                  <span class="mono preset-num">01</span>
+                  <span class="preset-title">Dawn Walk</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="salt-air">
+                  <span class="mono preset-num">02</span>
+                  <span class="preset-title">Salt Air Standard</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="dusk-layers">
+                  <span class="mono preset-num">03</span>
+                  <span class="preset-title">Dusk Layers</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="low-tide">
+                  <span class="mono preset-num">04</span>
+                  <span class="preset-title">Low Tide</span>
+                </button>
               </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4641254889" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
+              <div class="dock-actions">
+                <button type="button" class="btn btn-ink" id="shuffle-fit">Shuffle Look</button>
+                <button type="button" class="btn btn-line" id="copy-fit">Copy Fit Link</button>
+              </div>
+              <p class="copy-status mono" id="copy-status" role="status" aria-live="polite"></p>
             </div>
-          </article>
 
-          <article class="card reveal" data-category="bottoms">
-            <a class="card-media" href="https://www.etsy.com/listing/4639754605" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-shore-script-joggers.jpg" alt="Shore Script Joggers in pigment Slate Blue with Shore Cartel logo on the upper left leg" width="1200" height="1500" loading="lazy" />
-              <span class="card-index mono">04</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Bottoms</span>
-                <span>$64.99–$69.99</span>
+            <div class="dock-card receipt-card" aria-live="polite">
+              <div class="dock-card-head">
+                <p class="mono dock-label">Outfit Tag</p>
+                <span class="mono dock-sub">3 Pieces</span>
               </div>
-              <h3>Shore Script Joggers</h3>
-              <p class="card-color">Pigment Slate Blue · fleece sweatpants</p>
-              <p class="card-copy">Clean clothes. Dirty habits. Shore Cartel logo printed high on the left leg.</p>
-              <div class="spec-row">
-                <span class="spec mono">XS–2XL</span>
-                <span class="spec mono">High left leg</span>
+              <ul class="receipt-list" id="fit-list"></ul>
+              <div class="receipt-total">
+                <span class="mono">Look Total</span>
+                <strong class="mono" id="look-total">$0.00</strong>
               </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4639754605" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
+              <p class="receipt-note">Listing prices as shown on Etsy. Shipping and taxes are calculated at checkout.</p>
+              <a class="btn btn-ink btn-block" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Shop All 32 Pieces on Etsy <span aria-hidden="true">&#8599;</span></a>
             </div>
-          </article>
-
-          <article class="card reveal" data-category="headwear">
-            <a class="card-media" href="https://www.etsy.com/listing/4639061604" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-signature-cap.jpg" alt="Signature Two-Tone Cap with natural cream crown, midnight navy brim, and embroidered Shore Cartel logo" width="1200" height="1500" loading="lazy" />
-              <span class="card-index mono">05</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Headwear</span>
-                <span>$34.99</span>
-              </div>
-              <h3>Signature Two-Tone Cap</h3>
-              <p class="card-color">Natural &amp; Midnight · embroidered hat</p>
-              <p class="card-copy">Windows down. Radio off. Cream crown, navy brim, Shore Cartel logo embroidered on the front.</p>
-              <div class="spec-row">
-                <span class="spec mono">One size</span>
-                <span class="spec mono">Embroidery</span>
-              </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4639061604" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal" data-category="bottoms">
-            <a class="card-media" href="https://www.etsy.com/listing/4645159304" target="_blank" rel="noopener noreferrer">
-              <img src="assets/product-sea-pine-leggings.jpg" alt="Sea Pine Green Pocket Leggings with white Shore Cartel mark on the rear waistband" width="1200" height="1500" loading="lazy" />
-              <span class="card-index mono">06</span>
-            </a>
-            <div class="card-body">
-              <div class="card-meta mono">
-                <span>Activewear</span>
-                <span>$64.99</span>
-              </div>
-              <h3>Sea Pine Green Pocket Leggings</h3>
-              <p class="card-color">Sea Pine Green · pocket leggings</p>
-              <p class="card-copy">Solid Sea Pine Green with black stitching and the white Shore Cartel mark on the rear waistband.</p>
-              <div class="spec-row">
-                <span class="spec mono">2XS–6XL</span>
-                <span class="spec mono">Side pocket</span>
-              </div>
-              <a class="card-link" href="https://www.etsy.com/listing/4645159304" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        </div>
-
-        <div class="collection-cta reveal">
-          <a class="btn btn-dark" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Browse all 32 pieces on Etsy</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="brand" id="brand">
-      <div class="wrap brand-grid">
-        <div class="reveal">
-          <p class="mono eyebrow">The brand</p>
-          <h2>The beach closes.<br />We don't.</h2>
+    <!-- ============ ETHOS ============ -->
+    <section class="ethos" id="ethos" aria-labelledby="ethos-title">
+      <div class="wrap ethos-grid">
+        <div>
+          <p class="mono eyebrow">03 / Ethos</p>
+          <h2 id="ethos-title">The beach closes.<br />We don't.</h2>
         </div>
-        <div class="brand-copy reveal">
+        <div class="ethos-copy">
           <p>Welcome to Shore Cartel. Quiet coastal essentials built on heavyweight cotton tees, pigment-dyed fleece hoodies and crewnecks, joggers, activewear, and signature headwear.</p>
           <p>Every piece is made to order and ships with tracking across the US. See each listing for detailed garment measurements, and message us anytime with sizing questions.</p>
-          <ul class="palette" aria-label="Colorways in this lookbook">
+          <ul class="palette" aria-label="Colorways in the closet">
             <li><span style="--c:#F3EBDD"></span><em class="mono">Cream</em></li>
             <li><span style="--c:#0D2B45"></span><em class="mono">Deep Navy</em></li>
             <li><span style="--c:#8EA4BC"></span><em class="mono">Slate Blue</em></li>
@@ -251,28 +282,12 @@
         </div>
       </div>
     </section>
-
-    <section class="droplist" id="drop-list">
-      <div class="wrap droplist-grid">
-        <div class="reveal">
-          <p class="mono eyebrow">Drop list</p>
-          <h2>First to know on new drops.</h2>
-          <p>New pieces, seasonal colorways, and limited runs. Follow <a href="https://www.instagram.com/shorecartel/" target="_blank" rel="noopener noreferrer">@shorecartel</a> in the meantime.</p>
-        </div>
-        <form class="drop-form reveal" id="droplist-form" novalidate>
-          <label class="sr-only" for="droplist-email">Email address</label>
-          <input id="droplist-email" name="email" type="email" autocomplete="email" placeholder="Email address" required />
-          <button class="btn btn-light" type="submit">Join</button>
-          <p class="drop-status" id="droplist-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
     <div class="wrap footer-top">
       <a href="#top" aria-label="Back to top">
-        <img src="assets/logo-live-cream.png" alt="Shore Cartel" width="168" height="89" />
+        <img src="assets/logo-live-cream.png" alt="Shore Cartel" width="160" height="84" />
       </a>
       <p>Made for the walk back from the beach.</p>
       <nav class="footer-socials" aria-label="Social">
@@ -284,10 +299,41 @@
       </nav>
     </div>
     <div class="wrap footer-bottom mono">
-      <span>© 2026 Shore Cartel</span>
-      <span>@shorecartel · ShoreCartel.com</span>
+      <span>&copy; 2026 Shore Cartel</span>
+      <span>@shorecartel &middot; ShoreCartel.com</span>
     </div>
   </footer>
+
+  <!-- ============ SLIDE-OVER GARMENT SPEC DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" hidden>
+    <div class="drawer-head">
+      <span class="mono" id="drawer-index">Garment Spec</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close garment spec">&#215;</button>
+    </div>
+    <div class="drawer-scroll">
+      <div class="drawer-media" id="drawer-media">
+        <img id="drawer-img" src="assets/product-cartel-standard-tee.jpg" alt="" width="1200" height="1500" />
+      </div>
+      <div class="drawer-body">
+        <div class="drawer-meta mono"><span id="drawer-cat"></span><span id="drawer-price"></span></div>
+        <h3 id="drawer-title"></h3>
+        <p class="drawer-sub" id="drawer-color"></p>
+        <p class="drawer-copy" id="drawer-copy"></p>
+        <dl class="drawer-specs">
+          <div><dt class="mono">Sizes</dt><dd id="drawer-sizes"></dd></div>
+          <div><dt class="mono">Detail</dt><dd id="drawer-detail"></dd></div>
+          <div><dt class="mono">Colorway</dt><dd id="drawer-colorway"></dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="drawer-actions">
+      <button type="button" class="btn btn-line" id="drawer-equip" aria-pressed="false">Try On in Fitting Room</button>
+      <a class="btn btn-ink" id="drawer-shop" href="https://www.etsy.com/shop/ShoreCartel" target="_blank" rel="noopener noreferrer">Buy on Etsy <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </aside>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
