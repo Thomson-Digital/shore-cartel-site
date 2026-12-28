@@ -761,6 +761,46 @@ h2 { margin: 0; font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; lett
 }
 .palette em { font-style: normal; color: var(--muted); }
 
+
+/* ---------- DROP LIST (v4.3) ---------- */
+.drop-list {
+  background: var(--plaster);
+  color: var(--ink);
+  padding: 64px 0;
+  border-top: 1px solid var(--line-light);
+}
+.drop-list-inner {
+  display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 40px; align-items: center;
+}
+.drop-list-copy h2 {
+  margin: 0 0 10px; font-size: clamp(1.6rem, 2.6vw, 2.2rem); letter-spacing: -0.02em; line-height: 1.15; font-weight: 600;
+}
+.drop-list-copy p:not(.eyebrow) { margin: 0; color: var(--ink-soft); font-size: 1rem; max-width: 40ch; }
+.drop-list-form { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.drop-list-label { color: var(--muted); letter-spacing: 0.12em; }
+.drop-list-row { display: flex; gap: 10px; align-items: stretch; }
+.drop-list-input {
+  flex: 1 1 auto; min-width: 0;
+  min-height: 50px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(10, 20, 31, 0.22);
+  background: #fbf8f2;
+  color: var(--ink);
+  font: inherit; font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.drop-list-input::placeholder { color: #8a94a0; }
+.drop-list-input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(201, 181, 151, 0.45); }
+.drop-list-input:focus-visible { outline: 2px solid #c9b597; outline-offset: 2px; }
+.drop-list-submit { min-height: 50px; padding: 12px 24px; white-space: nowrap; flex: 0 0 auto; }
+.drop-list-note { margin: 2px 0 0; font-size: 0.84rem; color: var(--muted); }
+#drop-list { scroll-margin-top: 68px; }
+
+/* Ethos palette: full catalog colors (v4.3) */
+.palette { gap: 12px 22px; }
+.palette li { min-width: 0; }
+
 /* ---------- FOOTER ---------- */
 .footer {
   background: var(--obsidian);
@@ -850,6 +890,7 @@ h2 { margin: 0; font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; lett
   .fitting-layout { grid-template-columns: 1fr; }
   .arch-mirror { max-width: 420px; }
   .ethos-grid { grid-template-columns: 1fr; gap: 24px; }
+  .drop-list-inner { grid-template-columns: 1fr; gap: 24px; }
 }
 
 @media (max-width: 720px) {
@@ -1070,4 +1111,13 @@ h2 { margin: 0; font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; lett
   .filter-pill { padding: 8px 12px; }
   .mirror-caption { font-size: 0.58rem; letter-spacing: 0.02em; padding: 0 2px; white-space: nowrap; }
   .receipt-name { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; }
+}
+
+/* ---------- v4.3 mobile ---------- */
+@media (max-width: 720px) {
+  .drop-list { padding: 48px 0; }
+  .drop-list-inner { grid-template-columns: 1fr; gap: 22px; }
+  .drop-list-row { flex-direction: column; }
+  .drop-list-submit { width: 100%; }
+  .palette { gap: 12px 16px; }
 }
